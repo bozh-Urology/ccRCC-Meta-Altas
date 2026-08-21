@@ -1,0 +1,6 @@
+﻿Asset,Count,Description
+Gene index,1,Search index and summary metrics
+Gene detail shards,128,All meta and per-platform gene results
+Volcano datasets,41,Per-platform volcano points
+Differential CSV downloads,41,Full all-gene results
+Meta-analysis CSV,1,Full random-effects meta-analysis

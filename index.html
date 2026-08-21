@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ccRCC Meta Altas gene explorer and downloads.">
+  <title>ccRCC Meta Altas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#explorer" aria-label="ccRCC Meta Altas home"><span class="brand-mark">CC</span><span>ccRCC Meta Altas</span></a>
+    <nav aria-label="Primary navigation"><a href="#explorer">Gene Explorer</a><a href="#downloads">Downloads</a></nav>
+  </header>
+
+  <main>
+    <section id="explorer" class="hero gene-section">
+      <h1>ccRCC Meta Altas</h1>
+      <form id="hero-search" class="search-shell" role="search">
+        <label class="sr-only" for="gene-search">Search an HGNC gene symbol</label>
+        <input id="gene-search" autocomplete="off" placeholder="Search a gene symbol, for example CA9" spellcheck="false">
+        <button type="submit">Explore gene</button>
+        <div id="suggestions" class="suggestions" hidden></div>
+      </form>
+      <div class="section-heading explorer-heading"><div><span class="kicker">Gene Explorer</span><h2 id="gene-title">CA9</h2></div><div id="gene-badges" class="badges"></div></div>
+      <div id="empty-gene" class="empty-panel"></div>
+      <div id="gene-content" hidden>
+        <div id="meta-cards" class="metric-grid"></div>
+        <article class="panel forest-panel"><div class="panel-title"><h3>Forest plot</h3><span class="legend"><i class="dot up"></i>Higher in ccRCC <i class="dot down"></i>Lower</span></div><div class="canvas-scroll"><canvas id="forest-canvas" aria-label="Forest plot of Hedges g across datasets"></canvas></div></article>
+        <article class="panel table-panel"><div class="panel-title"><h3>All differential results</h3><label class="compact-control">Show <select id="detail-filter"><option value="all">all platforms</option><option value="sig">significant only</option><option value="measured">measured only</option></select></label></div><div class="table-wrap"><table id="gene-table"><thead><tr><th>Dataset</th><th>Direction</th><th>logFC</th><th>P value</th><th>FDR*</th><th>Hedges’ g</th><th>95% CI</th><th>n ccRCC / Control</th><th>Input format</th><th>Result</th></tr></thead><tbody></tbody></table></div></article>
+      </div>
+    </section>
+
+    <section id="downloads" class="section">
+      <div class="section-heading"><h2>Downloads</h2><a class="primary-link" href="downloads/ccRCC_random_effects_Hedges_g_meta_analysis.csv" download>Meta-analysis CSV</a></div>
+      <div class="download-feature"><a href="downloads/differential_analysis_run_report.csv" download>Analysis run report</a><a href="downloads/meta_analysis_study_summary.csv" download>Meta study summary</a><a href="downloads/ccRCC_dataset_check_report.csv" download>Dataset audit</a><a href="downloads/excluded_non_ccRCC_or_control_samples.csv" download>Excluded samples</a></div>
+      <div class="table-wrap"><table id="download-table"><thead><tr><th>Dataset</th><th>GSE</th><th>Platform</th><th>Cases / Controls</th><th>Genes</th><th>UP / DOWN</th><th>Full CSV</th></tr></thead><tbody></tbody></table></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,402 @@
+﻿Dataset,GSE,GSM,title,Exclusion_Reason
+GSE11024,GSE11024,GSM278775,CHR_KIDNEY_1,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278776,CHR_KIDNEY_2,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278777,CHR_KIDNEY_4,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278778,CHR_KIDNEY_7,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278779,CHR_KIDNEY_9,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278780,CHR_KIDNEY_11,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278793,ON_KIDNEY_2,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278794,ON_KIDNEY_3,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278795,ON_KIDNEY_4,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278796,ON_KIDNEY_5,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278797,ON_KIDNEY_6,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278798,ON_KIDNEY_7,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278799,ON_KIDNEY_8,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278800,P1_KIDNEY_1,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278801,P1_KIDNEY_2,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278802,P1_KIDNEY_3,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278803,P1_KIDNEY_4,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278804,P1_KIDNEY_5,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278805,P1_KIDNEY_6,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278806,P1_KIDNEY_8,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278807,P1_KIDNEY_9,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278808,P1_KIDNEY_11,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278809,P1_KIDNEY_18,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278810,P1_KIDNEY_19,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278811,P2_KIDNEY_2,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278812,P2_KIDNEY_3,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278813,P2_KIDNEY_4,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278814,P2_KIDNEY_11,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278815,P2_KIDNEY_12,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278816,P2_KIDNEY_13,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278817,WM_KIDNEY_53,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278818,WM_KIDNEY_54,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278819,WM_KIDNEY_55,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278820,WM_KIDNEY_56,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278821,WM_KIDNEY_57,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278822,WM_KIDNEY_58,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278823,WM_KIDNEY_59,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278824,WM_KIDNEY_60,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278825,WM_KIDNEY_61,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278826,WM_KIDNEY_62,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278827,WM_KIDNEY_63,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278828,WM_KIDNEY_64,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278829,WM_KIDNEY_65,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278830,WM_KIDNEY_66,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278831,WM_KIDNEY_67,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278832,WM_KIDNEY_68,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278833,WM_KIDNEY_69,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278834,WM_KIDNEY_70,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278835,WM_KIDNEY_71,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278836,WM_KIDNEY_72,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278837,WM_KIDNEY_73,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278838,WM_KIDNEY_74,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278839,WM_KIDNEY_75,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278840,WM_KIDNEY_76,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278841,WM_KIDNEY_77,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278842,WM_KIDNEY_78,Not an eligible human ccRCC/Control sample
+GSE11024,GSE11024,GSM278843,WM_KIDNEY_79,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281278,clear cell sarcoma of the kidney; CCSK_HA302,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281279,collecting duct carcinoma; CDC_HD85,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281280,collecting duct carcinoma; CDC_HD91,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281281,chromophobe renal cell cancer; chRCC_HA315,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281282,chromophobe renal cell cancer; chRCC_HA417,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281283,chromophobe renal cell cancer; chRCC_HA88,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281284,chromophobe renal cell cancer; chRCC_HD29,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281311,fetal normal kidney; Fkfemale_FKF,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281312,fetal normal kidney; FKmale_FKM,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281313,renal lipoma ; LP_HD1847,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281317,papillary renal cell cancer; pRCCa_HD100,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281318,papillary renal cell cancer; pRCCa_HD101,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281319,papillary renal cell cancer; pRCCa_HD108,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281320,papillary renal cell cancer; pRCCa_HD1562T1,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281321,papillary renal cell cancer; pRCCa_HD1562T2,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281322,papillary renal cell cancer; pRCCa_HD193A,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281323,papillary renal cell cancer; pRCCa_HD193B,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281324,papillary renal cell cancer; pRCCa_HD208,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281325,papillary renal cell cancer; pRCCa_HD21,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281326,papillary renal cell cancer; pRCCa_HD95,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281327,papillary renal cell cancer; pRCCb_FR503,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281328,papillary renal cell cancer; pRCCb_HA393B,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281329,papillary renal cell cancer; pRCCb_HA454a,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281330,papillary renal cell cancer; pRCCb_HA454b,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281331,papillary renal cell cancer; pRCCb_HA456a,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281332,papillary renal cell cancer; pRCCb_HD11,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281333,papillary renal cell cancer; pRCCb_HD183,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281334,papillary renal cell cancer; pRCCb_HD38a,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281335,papillary renal cell cancer; pRCCb_HD38b,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281336,renal oncocytoma; RO_HD1175,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281337,renal oncocytoma; RO_HD171A,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281338,renal oncocytoma; RO_HD30,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281339,renal oncocytoma; RO_HD37,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281340,rhabdoid tumor of kidney; RhT_HD4,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281341,Wilms' tumor; WT_RK16,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281342,Wilms' tumor; WT_RK20,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281343,Wilms' tumor; WT_RK34,Not an eligible human ccRCC/Control sample
+GSE11151,GSE11151,GSM281344,Wilms' tumor; WT_RK42,Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391162,"papillary RCC kidney tumor sample, biological rep1",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391163,"papillary RCC kidney tumor sample, biological rep2",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391164,"papillary RCC kidney tumor sample, biological rep3",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391165,"papillary RCC kidney tumor sample, biological rep4",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391166,"papillary RCC kidney tumor sample, biological rep5",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391167,"papillary RCC kidney tumor sample, biological rep6",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391168,"papillary RCC kidney tumor sample, biological rep7",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391169,"papillary RCC kidney tumor sample, biological rep8",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391170,"papillary RCC kidney tumor sample, biological rep9",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391171,"papillary RCC kidney tumor sample, biological rep10",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391172,"papillary RCC kidney tumor sample, biological rep11",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391173,"Transitional cell cancer kidney tumor sample, biological rep1",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391174,"Transitional cell cancer kidney tumor sample, biological rep2",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391175,"Transitional cell cancer kidney tumor sample, biological rep3",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391176,"Transitional cell cancer kidney tumor sample, biological rep4",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391177,"Transitional cell cancer kidney tumor sample, biological rep5",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391178,"Transitional cell cancer kidney tumor sample, biological rep6",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391179,"Transitional cell cancer kidney tumor sample, biological rep7",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391180,"Transitional cell cancer kidney tumor sample, biological rep8",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391181,"chromophobe RCC kidney tumor sample, biological rep1",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391182,"chromophobe RCC kidney tumor sample, biological rep2",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391183,"chromophobe RCC kidney tumor sample, biological rep3",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391184,"chromophobe RCC kidney tumor sample, biological rep4",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391185,"chromophobe RCC kidney tumor sample, biological rep5",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391186,"chromophobe RCC kidney tumor sample, biological rep6",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391187,"Oncocytoma kidney tumor sample, biological rep1",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391188,"Oncocytoma kidney tumor sample, biological rep2",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391189,"Oncocytoma kidney tumor sample, biological rep3",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391190,"Oncocytoma kidney tumor sample, biological rep4",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391191,"Oncocytoma kidney tumor sample, biological rep5",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391192,"Oncocytoma kidney tumor sample, biological rep6",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391193,"Oncocytoma kidney tumor sample, biological rep7",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391194,"Oncocytoma kidney tumor sample, biological rep8",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391195,"Oncocytoma kidney tumor sample, biological rep9",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391196,"Oncocytoma kidney tumor sample, biological rep10",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391197,"Oncocytoma kidney tumor sample, biological rep11",Not an eligible human ccRCC/Control sample
+GSE15641,GSE15641,GSM391198,"Oncocytoma kidney tumor sample, biological rep12",Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989753,VM83 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989754,VM90 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989755,VM91_1 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989756,VM91_2 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989757,VM38_1 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989758,VM92 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989759,VM54 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989760,VM81_1 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989761,VM81_2 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989762,VM90_1 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989763,VM90_2 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989764,VM38_2 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989765,VM28 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989766,VM66 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989767,VM36 Metastasis CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989768,VM60 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989769,VM38 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989770,VM47 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989771,VM12 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989772,VM14 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989773,VM54 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989774,VM20 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989775,VM09 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989776,VM23 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989777,VM40 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989778,VM10 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989779,VM49 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989780,VM35 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989781,VM32 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989782,VM46 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989783,VM58 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989784,VM26 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989785,VM30 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989786,VM41 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989787,VM44 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989788,VM67 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989789,VM36 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989790,VM34 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989791,VM50 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989792,VM65 Primary Tumour CCRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989793,VM27 Primary Tumour Chromophobe,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989794,VM16 Primary Tumour Chromophobe,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989795,VM45 Primary Tumour Chromophobe,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989796,VM42 Primary Tumour Chromophobe,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989797,VM52 Primary Tumour FH Def RCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989798,VM43 Primary Tumour FH Def RCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989799,VM29 Primary Tumour Oncocytic,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989800,VM61 Primary Tumour Oncocytic,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989801,VM64 Primary Tumour Oncocytic,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989802,VM19 Primary Tumour Oncocytic,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989803,VM62 Primary Tumour Papillary,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989804,VM37 Primary Tumour Papillary,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989805,VM15 Primary Tumour Papillary,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989806,VM57 Primary Tumour Papillary,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989807,VM68 Primary Tumour Papillary,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989808,VM22 Primary Tumour Papillary,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989809,VM31 Primary Tumour Papillary,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989810,VM18 Primary Tumour Papillary,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989812,Matched_DB1 Primary Tumour ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989813,Matched_DB1 Metastasis ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989815,Matched_DB2 Metastasis ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989816,Matched_DB2 Primary Tumour ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989818,Matched_DB3 Primary Tumour ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989819,Matched_DB3 Metastasis ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989820,Matched_DB4 Adjacent_Arenal_Gland,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989821,Matched_DB4 Metastasis ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989822,Matched_DB4 Primary Tumour ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989824,Matched_DB5 Primary Tumour ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989825,Matched_DB5 Metastasis ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989827,Matched_DB6 Primary Tumour ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989828,Matched_DB6 Metastasis ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989829,Matched_DB7 Metastasis ccRCC,Not an eligible human ccRCC/Control sample
+GSE251905,GSE251905,GSM7989831,Matched_DB7 Primary Tumour ccRCC,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655529,chRCC01,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655530,chRCC02,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655531,chRCC03,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655532,chRCC04,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655533,chRCC05,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655534,chRCC06,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655535,chRCC07,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655536,chRCC08,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655537,chRCC09,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655538,chRCC10,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655539,PRCC1_01,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655540,PRCC1_02,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655541,PRCC1_03,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655542,PRCC1_04,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655543,PRCC1_05,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655544,PRCC1_06,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655545,PRCC1_07,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655546,PRCC1_08,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655547,PRCC1_09,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655548,PRCC1_10,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655549,PRCC1_11,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655550,PRCC1_12,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655551,PRCC1_13,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655552,PRCC1_14,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655553,PRCC1_15,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655554,PRCC1_16,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655555,PRCC1_17,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655556,PRCC1_18,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655557,PRCC1_19,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655558,PRCC1_20,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655559,PRCC1_21,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655560,PRCC1_22,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655561,PRCC2_01,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655562,PRCC2_02,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655563,PRCC2_03,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655564,PRCC2_04,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655565,PRCC2_05,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655566,PRCC2_06,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655567,PRCC2_07,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655568,PRCC2_08,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655569,PRCC2_09,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655570,PRCC2_10,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655571,PRCC2_11,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655572,PRCC2_12,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655573,FH1,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655574,FH4,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655575,FH3,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655576,FH2,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655577,FH5,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655578,FHN1,Not an eligible human ccRCC/Control sample
+GSE26574,GSE26574,GSM655579,FHN2,Not an eligible human ccRCC/Control sample
+GSE285848,GSE285848,GSM8710188,S1,Not an eligible human ccRCC/Control sample
+GSE285848,GSE285848,GSM8710191,S2,Not an eligible human ccRCC/Control sample
+GSE285848,GSE285848,GSM8710194,S3,Not an eligible human ccRCC/Control sample
+GSE285848,GSE285848,GSM8710197,S4,Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM249,"Renal cell carcinoma: rclm-17, tumor 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM250,"Renal cell carcinoma: rclm-18, tumor 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM251,"Renal cell carcinoma: rclm-18, tumor 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM252,"Renal cell carcinoma: rclm-19, tumor 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM253,"Renal cell carcinoma: rclm-19, tumor 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM292,"Renal cell carcinoma: rcpm-29, tumor 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM293,"Renal cell carcinoma: rcpm-29, tumor 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM294,"Renal cell carcinoma: rcpm-30, tumor 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM295,"Renal cell carcinoma: rcpm-30, tumor 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM305,"Renal cell carcinoma: rcch-33, normal 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM306,"Renal cell carcinoma: rcch-33, tumor 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM307,"Renal cell carcinoma: rcch-33, normal 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM308,"Renal cell carcinoma: rcch-33, tumor 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM309,"Renal cell carcinoma: rcch-34, normal 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM310,"Renal cell carcinoma: rcch-34, tumor 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM312,"Renal cell carcinoma: rcch-34, normal 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM313,"Renal cell carcinoma: rcch-34, tumor 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM314,"Renal cell carcinoma: rcch-35, normal 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM315,"Renal cell carcinoma: rcch-35, tumor 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM316,"Renal cell carcinoma: rcch-35, normal 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM317,"Renal cell carcinoma: rcch-35, tumor 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM318,"Renal cell carcinoma: rcch-36, normal 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM319,"Renal cell carcinoma: rcch-36, tumor 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM320,"Renal cell carcinoma: rcch-36, normal 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM321,"Renal cell carcinoma: rcch-36, tumor 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM323,"Renal cell carcinoma: rccp-37, normal 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM324,"Renal cell carcinoma: rccp-37, tumor 1 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM325,"Renal cell carcinoma: rccp-37, normal 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL10,GSE3,GSM326,"Renal cell carcinoma: rccp-37, tumor 2 (part 2 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM143,"Renal cell carcinoma: rclm-17, tumor 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM144,"Renal cell carcinoma: rclm-18, tumor 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM145,"Renal cell carcinoma: rclm-18, tumor 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM146,"Renal cell carcinoma: rclm-19, tumor 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM147,"Renal cell carcinoma: rclm-19, tumor 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM201,"Renal cell carcinoma: rcpm-29, tumor 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM212,"Renal cell carcinoma: rcpm-29, tumor 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM223,"Renal cell carcinoma: rcpm-30, tumor 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM234,"Renal cell carcinoma: rcpm-30, tumor 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM333,"Renal cell carcinoma: rcch-33, normal 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM344,"Renal cell carcinoma: rcch-33, tumor 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM355,"Renal cell carcinoma: rcch-33, normal 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM366,"Renal cell carcinoma: rcch-33, tumor 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM369,"Renal cell carcinoma: rcch-34, normal 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM370,"Renal cell carcinoma: rcch-34, tumor 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM371,"Renal cell carcinoma: rcch-34, normal 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM372,"Renal cell carcinoma: rcch-34, tumor 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM373,"Renal cell carcinoma: rcch-35, normal 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM374,"Renal cell carcinoma: rcch-35, tumor 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM375,"Renal cell carcinoma: rcch-35, normal 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM376,"Renal cell carcinoma: rcch-35, tumor 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM377,"Renal cell carcinoma: rcch-36, normal 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM378,"Renal cell carcinoma: rcch-36, tumor 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM379,"Renal cell carcinoma: rcch-36, normal 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM380,"Renal cell carcinoma: rcch-36, tumor 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM381,"Renal cell carcinoma: rccp-37, normal 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM382,"Renal cell carcinoma: rccp-37, tumor 1 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM383,"Renal cell carcinoma: rccp-37, normal 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE3_GPL9,GSE3,GSM384,"Renal cell carcinoma: rccp-37, tumor 2 (part 1 of 2)",Not an eligible human ccRCC/Control sample
+GSE4125_GPL2649,GSE4125,GSM94484,SKT010 Chromophobe RCCA II,Not an eligible human ccRCC/Control sample
+GSE4125_GPL2649,GSE4125,GSM94486,SKT008 Conventional/granular RCCA III,Not an eligible human ccRCC/Control sample
+GSE4125_GPL2831,GSE4125,GSM94492,SKN013  Kidney,Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144461,"Normal kidney, 12 weeks old fetus [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144462,"Normal kidney, 21 weeks old fetus [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144464,Wilm's tumor [HG-U133A],Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144465,Clear cell sarcoma of the kidney [HG-U133A],Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144466,"Pappilary renal cell tumor, pT1,G1 [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144467,"Pappilary renal cell tumor, pT3,G3 [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144470,"Chromophobe RCC, pooled# [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144471,"Renal oncocytoma, pooled [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144472,"Normal kidney, 13 weeks old fetus [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144473,"Normal kidney, 20 weeks old fetus [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144475,"ESRD kidney, HD94 [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144476,ARCD kidney HD105 [HG-U133A],Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144477,"ARCD kidney, HD123 [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144478,"ARCD kidney, HD195 [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144479,"ARCD kidney, HD209 [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL96,GSE6280,GSM144480,"ESRD kidney, HD217 [HG-U133A]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144481,"Normal kidney, 12 weeks old fetus [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144482,"Normal kidney, 21 weeks old fetus [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144484,Wilm's tumor [HG-U133B],Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144485,Clear cell sarcoma of the kidney [HG-U133B],Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144486,"Pappilary renal cell tumor, pT1,G1 [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144487,"Pappilary renal cell tumor, pT3,G3 [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144490,"Chromophobe RCC, pooled# [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144491,"Renal oncocytoma, pooled [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144492,"Normal kidney, 13 weeks old fetus [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144493,"Normal kidney, 20 weeks old fetus [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144495,"ESRD kidney, HD94 [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144496,ARCD kidney HD105 [HG-U133B],Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144497,"ARCD kidney, HD123 [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144498,"ARCD kidney, HD195 [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144499,"ARCD kidney, HD209 [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE6280_GPL97,GSE6280,GSM144500,"ESRD kidney, HD217 [HG-U133B]",Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177133,P3_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177135,P3_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177291,P3_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177294,P3_R2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177297,P4_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177298,P4_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177299,P5_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177300,P5_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177301,P9_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177302,P9_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177303,P12_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177304,P12_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177305,P14_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177306,P14_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177307,P15_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177308,P15_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177309,P16_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177310,P16_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177311,P19_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177312,P19_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177320,P22_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177330,P22_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177332,P23_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177333,P23_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177334,P24_L1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177336,P24_R1,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177340,P4_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177342,P4_R2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177343,P5_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177345,P5_R2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177346,P9_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177347,P9_R2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177348,P12_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177349,P12_R2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177350,P14_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177351,P14_R2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177352,P15_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177353,P15_R2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177354,P16_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177355,P16_R2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177356,P19_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177357,P19_R2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177361,P22_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177362,P22_R2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177363,P23_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177364,P23_R2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177365,P24_L2,Not an eligible human ccRCC/Control sample
+GSE7367,GSE7367,GSM177366,P24_R2,Not an eligible human ccRCC/Control sample
