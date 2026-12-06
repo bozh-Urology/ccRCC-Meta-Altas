@@ -9,34 +9,182 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#explorer" aria-label="ccRCC Meta Altas home"><span class="brand-mark">CC</span><span>ccRCC Meta Altas</span></a>
-    <nav aria-label="Primary navigation"><a href="#explorer">Gene Explorer</a><a href="#downloads">Downloads</a></nav>
+    <div class="frame topbar-inner">
+      <a class="brand" href="#explorer" aria-label="ccRCC Meta Altas home">
+        <span class="brand-mark" aria-hidden="true">CC</span>
+        <span>ccRCC Meta Altas</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#explorer">Gene Explorer</a>
+        <a href="#downloads">Downloads</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section id="explorer" class="hero gene-section">
-      <h1>ccRCC Meta Altas</h1>
-      <form id="hero-search" class="search-shell" role="search">
-        <label class="sr-only" for="gene-search">Search an HGNC gene symbol</label>
-        <input id="gene-search" autocomplete="off" placeholder="Search a gene symbol, for example CA9" spellcheck="false">
-        <button type="submit">Explore gene</button>
-        <div id="suggestions" class="suggestions" hidden></div>
-      </form>
-      <div class="section-heading explorer-heading"><div><span class="kicker">Gene Explorer</span><h2 id="gene-title">CA9</h2></div><div id="gene-badges" class="badges"></div></div>
+  <main class="frame">
+    <section id="explorer" aria-labelledby="portal-title">
+      <div class="explorer-intro">
+        <div class="intro-copy">
+          <p class="eyebrow">Research data portal</p>
+          <h1 id="portal-title">ccRCC Meta Altas</h1>
+          <p class="intro-description">Explore gene-level differential expression and random-effects meta-analysis across ccRCC datasets.</p>
+        </div>
+        <div class="intro-search">
+          <label class="search-label" for="gene-search">Find a gene</label>
+          <form id="hero-search" class="search-shell" role="search">
+            <div class="search-input">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                <circle cx="10" cy="10" r="6.5"></circle>
+                <path d="m15 15 5 5"></path>
+              </svg>
+              <input id="gene-search" autocomplete="off" placeholder="Enter an HGNC symbol, e.g. CA9" spellcheck="false" aria-describedby="search-help">
+            </div>
+            <button type="submit">Explore gene</button>
+            <div id="suggestions" class="suggestions" hidden></div>
+          </form>
+          <p class="search-help" id="search-help">Use an official HGNC gene symbol.</p>
+        </div>
+      </div>
+
+      <div class="explorer-heading">
+        <div>
+          <p class="eyebrow">Gene Explorer</p>
+          <h2 id="gene-title">CA9</h2>
+        </div>
+        <div id="gene-badges" class="badges"></div>
+      </div>
       <div id="empty-gene" class="empty-panel"></div>
       <div id="gene-content" hidden>
         <div id="meta-cards" class="metric-grid"></div>
-        <article class="panel forest-panel"><div class="panel-title"><h3>Forest plot</h3><span class="legend"><i class="dot up"></i>Higher in ccRCC <i class="dot down"></i>Lower</span></div><div class="canvas-scroll"><canvas id="forest-canvas" aria-label="Forest plot of Hedges g across datasets"></canvas></div></article>
-        <article class="panel table-panel"><div class="panel-title"><h3>All differential results</h3><label class="compact-control">Show <select id="detail-filter"><option value="all">all platforms</option><option value="sig">significant only</option><option value="measured">measured only</option></select></label></div><div class="table-wrap"><table id="gene-table"><thead><tr><th>Dataset</th><th>Direction</th><th>logFC</th><th>P value</th><th>FDR*</th><th>Hedges’ g</th><th>95% CI</th><th>n ccRCC / Control</th><th>Input format</th><th>Result</th></tr></thead><tbody></tbody></table></div></article>
+
+        <figure class="panel forest-panel" aria-labelledby="forest-heading">
+          <div class="panel-title">
+            <div>
+              <h3 id="forest-heading">Cross-study effect estimates</h3>
+              <p id="forest-method">Hedges’ g with 95% confidence intervals. The final row shows the random-effects summary.</p>
+            </div>
+            <ul class="legend" aria-label="Forest plot legend">
+              <li><span class="dot up" aria-hidden="true"></span>Higher in ccRCC</li>
+              <li><span class="dot down" aria-hidden="true"></span>Lower in ccRCC</li>
+              <li><span class="dot meta" aria-hidden="true"></span>Meta summary</li>
+            </ul>
+          </div>
+          <div class="canvas-scroll" tabindex="0" role="region" aria-label="Forest plot">
+            <canvas id="forest-canvas" role="img" aria-label="Forest plot of Hedges’ g across datasets" aria-describedby="forest-method forest-note"></canvas>
+          </div>
+          <figcaption class="panel-note" id="forest-note">Positive effects indicate higher expression in ccRCC. Negative effects indicate lower expression.</figcaption>
+        </figure>
+
+        <article class="panel table-panel" aria-labelledby="results-heading">
+          <div class="panel-title">
+            <div>
+              <h3 id="results-heading">Dataset-level results</h3>
+              <p>Review differential expression, effect estimates, and sample sizes for each dataset.</p>
+            </div>
+            <label class="compact-control" for="detail-filter">
+              Display
+              <select id="detail-filter">
+                <option value="all">All platforms</option>
+                <option value="sig">Significant only</option>
+                <option value="measured">Measured only</option>
+              </select>
+            </label>
+          </div>
+          <div class="table-wrap" tabindex="0" role="region" aria-labelledby="results-heading">
+            <table id="gene-table" aria-labelledby="results-heading" aria-describedby="availability-note">
+              <thead>
+                <tr>
+                  <th scope="col">Dataset</th>
+                  <th scope="col">Direction</th>
+                  <th scope="col" class="cell-numeric">logFC</th>
+                  <th scope="col" class="cell-numeric">P value</th>
+                  <th scope="col" class="cell-numeric">FDR</th>
+                  <th scope="col" class="cell-numeric cell-effect">Hedges’ g</th>
+                  <th scope="col" class="cell-numeric">95% CI</th>
+                  <th scope="col" class="cell-numeric">n ccRCC / Control</th>
+                  <th scope="col" class="cell-format">Input format</th>
+                  <th scope="col" class="cell-download">Result</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p class="panel-note" id="availability-note">Availability varies by platform. “Not measured” indicates that a gene was not measured or mapped in that dataset.</p>
+        </article>
       </div>
     </section>
 
-    <section id="downloads" class="section">
-      <div class="section-heading"><h2>Downloads</h2><a class="primary-link" href="downloads/ccRCC_random_effects_Hedges_g_meta_analysis.csv" download>Meta-analysis CSV</a></div>
-      <div class="download-feature"><a href="downloads/differential_analysis_run_report.csv" download>Analysis run report</a><a href="downloads/meta_analysis_study_summary.csv" download>Meta study summary</a><a href="downloads/ccRCC_dataset_check_report.csv" download>Dataset audit</a><a href="downloads/excluded_non_ccRCC_or_control_samples.csv" download>Excluded samples</a></div>
-      <div class="table-wrap"><table id="download-table"><thead><tr><th>Dataset</th><th>GSE</th><th>Platform</th><th>Cases / Controls</th><th>Genes</th><th>UP / DOWN</th><th>Full CSV</th></tr></thead><tbody></tbody></table></div>
+    <section id="downloads" aria-labelledby="downloads-heading">
+      <div class="downloads-heading">
+        <h2 id="downloads-heading">Downloads</h2>
+        <p>Access the meta-analysis output, analysis reports, and full dataset-level results.</p>
+      </div>
+      <div class="panel meta-download">
+        <div>
+          <p class="eyebrow">Meta-analysis output</p>
+          <h3>Random-effects meta-analysis</h3>
+          <p class="description">Gene-level Hedges’ g estimates and summary statistics.</p>
+        </div>
+        <a class="primary-link" href="downloads/ccRCC_random_effects_Hedges_g_meta_analysis.csv" download aria-label="Download random-effects meta-analysis CSV">Download CSV</a>
+      </div>
+
+      <div class="download-feature">
+        <a class="report-card" href="downloads/differential_analysis_run_report.csv" download>
+          <strong>Analysis run report</strong>
+          <span class="report-description">Review the analysis execution report.</span>
+          <span class="report-link">Download CSV <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="report-card" href="downloads/meta_analysis_study_summary.csv" download>
+          <strong>Meta study summary</strong>
+          <span class="report-description">Inspect the study summary for the meta-analysis.</span>
+          <span class="report-link">Download CSV <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="report-card" href="downloads/ccRCC_dataset_check_report.csv" download>
+          <strong>Dataset audit</strong>
+          <span class="report-description">Review dataset checks and audit output.</span>
+          <span class="report-link">Download CSV <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="report-card" href="downloads/excluded_non_ccRCC_or_control_samples.csv" download>
+          <strong>Excluded samples</strong>
+          <span class="report-description">Inspect the excluded-sample list.</span>
+          <span class="report-link">Download CSV <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+
+      <article class="panel download-results" aria-labelledby="datasets-heading">
+        <div class="panel-title">
+          <div>
+            <h3 id="datasets-heading">Full dataset results</h3>
+            <p>Download complete differential-analysis results for each dataset.</p>
+          </div>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="datasets-heading">
+          <table id="download-table" aria-labelledby="datasets-heading">
+            <thead>
+              <tr>
+                <th scope="col">Dataset</th>
+                <th scope="col">GSE</th>
+                <th scope="col">Platform</th>
+                <th scope="col" class="cell-numeric">Cases / Controls</th>
+                <th scope="col" class="cell-numeric">Genes</th>
+                <th scope="col" class="cell-numeric">UP / DOWN</th>
+                <th scope="col" class="cell-download">Full CSV</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </article>
     </section>
   </main>
+
+  <footer class="frame site-footer">
+    <div>
+      <strong>ccRCC Meta Altas</strong>
+      <p>Gene-level evidence and downloadable analysis outputs.</p>
+    </div>
+    <p>Interpret effect estimates and statistical significance in the context of each study.</p>
+  </footer>
 
   <script src="app.js"></script>
 </body>
